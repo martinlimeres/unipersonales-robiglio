@@ -21,6 +21,12 @@ Limitaciones conocidas de los datos:
 2. Si la firma es ilegible: secretario que firma junto a la jueza (Bienati, Limeres, Anesini con Robiglio; Villanueva, Cannessa con Hornos; Lorenzini firmó con ambos, así que no sirve para distinguir).
 3. Si tampoco: estilo. Robiglio escribe "Se deja constancia de que", "la suscripta" y, desde 2021 aproximadamente, no empieza los considerandos con "Que,". Hornos y Bonzón escriben "Se deja constancia que" y usan siempre "Que,". Entre 2017 y 2022 Robiglio también usó a veces "Que,", por eso el estilo es solo el último criterio.
 
+## Antes de buscar: período
+
+Si la consulta no indica años (por ejemplo "desde 2022", "de 2019 a 2021", "todos los años"), PREGUNTAR antes de buscar, con la herramienta de preguntas si está disponible, ofreciendo: "Todos los años" (recomendado si importa la exhaustividad), "Últimos 3 años", "Últimos 5 años" y la opción de indicar un rango. Si Martín ya indicó el período, no preguntar. Aplicar el período elegido con `--anio DESDE-HASTA` en todas las búsquedas y decirlo en la línea final ("Revisadas N fichas de AAAA a AAAA").
+
+Para ahorrar tiempo y créditos: empezar cada concepto con `--solo-lista`, leer completos solo los considerandos de las fichas candidatas y usar `--contexto 200` cuando alcance con un fragmento corto.
+
 ## Método de búsqueda obligatorio
 
 Seguir SIEMPRE estos pasos, aunque la consulta parezca simple.
