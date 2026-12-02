@@ -1,7 +1,7 @@
 ﻿id;registro;sala;fecha;año;materia;resultado;carátula;expediente;archivo_original;autoría_determinada_por;duplicados_descartados
 2017-B-0840;840-17;B;2017;2017;competencia;otro;;CCC60467/2017;Reg.SIGJ 840-17.B;firma;
 2017-B-0817;817-17;B;2017-11;2017;competencia;otro;'Piña Apple s/inf Ley 22.415' y DEV;CPE1304/2017;Reg.SIGJ 817-17.B;firma;
-2018-B-0029;29-18;B;2018;2018;competencia;revoca;;CPE1376/2016;Reg.SIGJ 29-18.B;"estilo (sin ""Que,"" y fórmula de cierre)";
+2018-B-0029;29-18;B;2018;2018;competencia;revoca;;CPE1376/2016/1/CA1;Reg.SIGJ 29-18.B;"estilo (sin ""Que,"" y fórmula de cierre)";
 2018-B-0043;43-18;B;2018;2018;competencia;dispone (contienda);BALEIRON, Noelia Soledad y otros si estafa y otros;CPE1643/2017;Reg.SIGJ 43-18.B;firma (verificada a mano);
 2018-B-0044;44-18;B;2018;2018;competencia;dispone (contienda);;CPE1043/2017;Reg.SIGJ 44-18.B;"estilo (sin ""Que,"" y fórmula de cierre)";
 2018-B-0229;229-18;B;2018;2018;competencia;dispone (contienda);;CPE269/2018;Reg.SIGJ 229-18.B;firma;
@@ -11,10 +11,10 @@
 2018-B-0531;531-18;B;2018;2018;ley 11.683;revoca;;CPE1297/2016/1/CA2;Reg.SIGJ 531-18.B;firma;
 2018-B-0579;579-18;B;2018;2018;ley 11.683;confirma;;CPE1828/2017;Reg.SIGJ 579-18.B;firma;
 2018-B-0664;664-18;B;2018;2018;ley 11.683;confirma;;CPE1825/2017;Reg.SIGJ 664-18.B;firma;
-2018-B-0701;701-18;B;2018;2018;competencia;otro;ALONSO, GONZALO TOMAS s/ infracción ley 22.415 en tentativa;CFP9290/2018;Reg.SIGJ 701-18.B;firma;
+2018-B-0701;701-18;B;2018;2018;competencia;otro;ALONSO, GONZALO TOMAS s/ infracción ley 22.415 en tentativa;CPE9290/2018/CA1;Reg.SIGJ 701-18.B;firma;
 2018-B-0931;931-18;B;2018;2018;ley 11.683;confirma;;CPE717/2018/CA1;Reg.SIGJ 931-18.B;firma;
 2018-B-0062;62-18;B;2018-02-28;2018;competencia;dispone (contienda);;CPE1485/2017;Reg.SIGJ 62-18.B;firma;
-2018-B-0215;215-18;B;2018-04-01;2018;competencia;dispone (contienda);;CPE165/2018;Reg.SIGJ 215-18.B;firma;
+2018-B-0215;215-18;B;2018-04-01;2018;competencia;dispone (contienda);;CPE165/2018/1/CA1;Reg.SIGJ 215-18.B;firma;
 2018-B-0400;400-18;B;2018-06;2018;competencia;otro;;;Reg.SIGJ 400-18.B;"estilo (sin ""Que,"" y fórmula de cierre)";
 2018-B-0427;427-18;B;2018-06;2018;competencia;otro;TIT CARGO S.A. Y OTROS SI INFRACCIÓN LEY 22.415;CPE19/2016;Reg.SIGJ 427-18.B;"estilo (sin ""Que,"" y fórmula de cierre)";
 2018-B-0466;466-18;B;2018-06-21;2018;ley 11.683;confirma;;CPE805/2017/CA1;Reg.SIGJ 466-18.B;firma;
@@ -24,24 +24,24 @@
 2018-B-0578;578-18;B;2018-07-11;2018;ley 11.683;confirma;;CPE1296/2017;Reg.SIGJ 578-18.B;firma;
 2018-B-0623;623-18;B;2018-08;2018;ley 11.683;confirma;;CPE1907/2017/CA1;Reg.SIGJ 623-18.B;firma;
 2018-B-0616;616-18;B;2018-08-13;2018;ley 11.683;confirma;;CPE1535/2017/CA1;Reg.SIGJ 616-18.B;firma;
-2018-B-0819;819-18;B;2018-09-02;2018;competencia;otro;;CPE688/2018;Reg.SIGJ 819-18.B;firma;
+2018-B-0819;819-18;B;2018-09-02;2018;competencia;otro;;CPE688/2018/1/CA1;Reg.SIGJ 819-18.B;firma;
 2018-B-0836;836-18;B;2018-10;2018;ley 11.683;confirma;;CPE320/2018/CA1;Reg.SIGJ 836-18.B;firma;
 2018-A-0957;957-18;A;2018-10-04;2018;ley 11.683;revoca;;CPE1239/2018;Reg.957-18.A;firma;
 2018-B-0975;975-18;B;2018-11;2018;competencia;dispone (contienda);INDUSTRIAS ALIMENTICIAS MENDOCINAS S.A. s/ infracción ley 24.769;CPE685/2018;Reg.SIGJ 975-18.B;firma;
 2018-A-0973;973-18;A;2018-11-03;2018;ley 11.683;confirma;;CPE704/2018/CA1;Reg.973-18.A;firma;
-2018-B-1056;1056-18;B;2018-12;2018;competencia;dispone (contienda);Iñaki Arturo ROMERO LUNA s/ infracción ley 22.415;FCB48581/2018;Reg.SIGJ 1056-18.B;firma;
+2018-B-1056;1056-18;B;2018-12;2018;competencia;dispone (contienda);Iñaki Arturo ROMERO LUNA s/ infracción ley 22.415;CPE48581/2018/1/CA1;Reg.SIGJ 1056-18.B;firma;
 2018-B-1080;1080-18;B;2018-12;2018;otra;revoca;;CPE105/2017/CA2;Reg.SIGJ 1080-18.B;firma;
 2018-B-1139;1139-18;B;2018-12;2018;otra;revoca;;CPE1361/2014/5/CA3;Reg.SIGJ 1139-18.B;firma;
 2018-B-1039;1039-18;B;2018-12-05;2018;inhibición;confirma;;CPE1218/2018/CA1;Reg.SIGJ 1039-18.B;firma;
 2019-B-0042;42-19;B;2019;2019;ley 11.683;confirma;;CPE1219/2018;Reg.SIGJ 42-19.B;firma;
-2019-B-0072;72-19;B;2019;2019;competencia;otro;ETCHEGARAY, Ricardo Daniel s/ infracción ley 24.769;CPE1513/2018;Reg.SIGJ 72-19.B;firma;
+2019-B-0072;72-19;B;2019;2019;competencia;otro;ETCHEGARAY, Ricardo Daniel s/ infracción ley 24.769;CPE1513/2018/1/CA1;Reg.SIGJ 72-19.B;firma;
 2019-B-0096;96-19;B;2019;2019;ley 11.683;confirma;;CPE984/2018/CA1;Reg.SIGJ 96-19.B;firma;
 2019-B-0168;168-19;B;2019;2019;ley 11.683;confirma;;CPE816/2018/CA1;Reg.SIGJ 168-19.B;firma;
-2019-B-0180;180-19;B;2019;2019;competencia;dispone (contienda);;CPE1333/2018;Reg.SIGJ 180-19.B;firma;
-2019-B-0214;214-19;B;2019;2019;competencia;dispone (contienda);;CPE1462/2018;Reg.SIGJ 214-19.B;firma;
-2019-B-0228;228-19;B;2019;2019;competencia;dispone (contienda);RODRÍGUEZ i ’ HERMANOS TRANSPORTES SA s/ infracción ley 24J69;CPE1431/2018;Reg.SIGJ 228-19.B;firma;
+2019-B-0180;180-19;B;2019;2019;competencia;dispone (contienda);;CPE1333/2018/1/CA1;Reg.SIGJ 180-19.B;firma;
+2019-B-0214;214-19;B;2019;2019;competencia;dispone (contienda);;CPE1462/2018/CA1;Reg.SIGJ 214-19.B;firma;
+2019-B-0228;228-19;B;2019;2019;competencia;dispone (contienda);RODRÍGUEZ i ’ HERMANOS TRANSPORTES SA s/ infracción ley 24J69;CPE1431/2018/1/CA1;Reg.SIGJ 228-19.B;firma;
 2019-B-0236;236-19;B;2019;2019;ley 11.683;confirma;;CPE921/2017/CA2;Reg.SIGJ 236-19.B;firma;
-2019-B-0251;251-19;B;2019;2019;competencia;confirma;;CPE1906/2017;Reg.SIGJ 251-19.B;firma;
+2019-B-0251;251-19;B;2019;2019;competencia;confirma;;CPE1906/2017/2/CA1;Reg.SIGJ 251-19.B;firma;
 2019-B-0279;279-19;B;2019;2019;ley 11.683;confirma;;CPE286/2018/CA1;Reg.SIGJ 279-19.B;firma;
 2019-B-0280;280-19;B;2019;2019;ley 11.683;confirma;;CPE307/2018/CA1;Reg.SIGJ 280-19.B;firma;
 2019-B-0343;343-19;B;2019;2019;competencia;dispone (contienda);;CPE1735/2018;Reg.SIGJ 343-19.B;firma;
@@ -50,7 +50,7 @@
 2019-B-0435;435-19;B;2019;2019;ley 11.683;revoca;;CPE1628/2018;Reg.SIGJ 435-19.B;firma;
 2019-B-0449;449-19;B;2019;2019;ley 11.683;confirma;;CPE779/2018/CA2;Reg.SIGJ 449-19.B;firma (verificada a mano);
 2019-B-0520;520-19;B;2019;2019;competencia;dispone (contienda);;CPE327/2019;Reg.SIGJ 520-19.B;firma;
-2019-B-0569;569-19;B;2019;2019;competencia;dispone (contienda);;CPE1560/2018;Reg.SIGJ 569-19.B;"estilo (sin ""Que,"" y fórmula de cierre)";
+2019-B-0569;569-19;B;2019;2019;competencia;dispone (contienda);;CPE1560/2018/1/CA2;Reg.SIGJ 569-19.B;"estilo (sin ""Que,"" y fórmula de cierre)";
 2019-B-0579;579-19;B;2019;2019;otra;confirma;;CPE1361/2014/5/CA3;Reg.SIGJ 579-19.B;firma;
 2019-B-0583;583-19;B;2019;2019;otra;revoca;;CCC47757/2017;Reg.SIGJ 583-19.B;firma;
 2019-B-0588;588-19;B;2019;2019;ley 11.683;confirma;;CPE1078/2018;Reg.SIGJ 588-19.B;firma;
@@ -58,60 +58,60 @@
 2019-B-0640;640-19;B;2019;2019;ley 11.683;confirma;;;Reg.SIGJ 640-19.B;firma;
 2019-B-0735;735-19;B;2019;2019;recurso de casación;otro;;CPE1361/2014/5/CA4;Reg.SIGJ 735-19.B;firma;
 2019-B-0748;748-19;B;2019;2019;ley 11.683;confirma;;CPE122/2019/CA1;Reg.SIGJ 748-19.B;firma;
-2019-B-0815;815-19;B;2019;2019;otra;revoca;;CPE932/2015;Reg.SIGJ 815-19.B;firma;
+2019-B-0815;815-19;B;2019;2019;otra;revoca;;CPE932/2015/4/2/CA2;Reg.SIGJ 815-19.B;firma;
 2019-B-0851;851-19;B;2019;2019;competencia;dispone (contienda);;CPE892/2019;Reg.SIGJ 851-19.B;firma;
 2019-B-0890;890-19;B;2019;2019;competencia;confirma;;CCC16067/2018;Reg.SIGJ 890-19.B;firma;
 2019-B-0930;930-19;B;2019;2019;ley 11.683;confirma;;CPE917/2019/CA1;Reg.SIGJ 930-19.B;firma;
 2019-B-1033;1033-19;B;2019;2019;ley 11.683;confirma;;CPE181/2019/CA1;Reg.SIGJ 1033-19.B;firma;
 2019-B-0040;40-19;B;2019-02;2019;ley 11.683;confirma;;CPE1233/2018/CA1;Reg.SIGJ 40-19.B;firma;
 2019-B-0044;44-19;B;2019-02;2019;ley 11.683;confirma;;CPE1666/2018/CA1;Reg.SIGJ 44-19.B;firma;
-2019-B-0071;71-19;B;2019-02-02;2019;competencia;otro;ETCHEGARAY, Ricardo Daniel s/ infracción ley 24.769;CPE1483/2018;Reg.SIGJ 71-19.B;firma;
+2019-B-0071;71-19;B;2019-02-02;2019;competencia;otro;ETCHEGARAY, Ricardo Daniel s/ infracción ley 24.769;CPE1483/2018/1/CA1;Reg.SIGJ 71-19.B;firma;
 2019-B-0010;10-19;B;2019-02-05;2019;competencia;otro;;CPE1146/2018/1/CA1;Reg.SIGJ 10-19.B;firma;
 2019-B-0011;11-19;B;2019-02-05;2019;inhibición;otro;;CPE779/2018/CA1;Reg.SIGJ 11-19.B;firma;
-2019-B-0204;204-19;B;2019-04;2019;competencia;dispone (contienda);;CPE1535/2018;Reg.SIGJ 204-19.B;firma;
+2019-B-0204;204-19;B;2019-04;2019;competencia;dispone (contienda);;CPE1535/2018/CA1;Reg.SIGJ 204-19.B;firma;
 2019-B-0260;260-19;B;2019-04;2019;competencia;dispone (contienda);ambas “TOMREL SA s/ inff. Ley 24.769;CPE188/2019/1/CA1;Reg.SIGJ 260-19.B;firma;
-2019-B-0277;277-19;B;2019-04;2019;competencia;revoca;;CPE1084/2018;Reg.SIGJ 277-19.B;firma;
-2019-B-0215;215-19;B;2019-04-07;2019;competencia;dispone (contienda);;CPE1465/2018;Reg.SIGJ 215-19.B;firma;
-2019-B-0281;281-19;B;2019-05;2019;competencia;confirma;BLAKSLEY, Enrique Juan y otros s/ infracción art. 303, 310 -incorporado por ley 26.733 e infracción a la ley 24.769;CPE1118/2017;Reg.SIGJ 281-19.B;firma;
-2019-B-0353;353-19;B;2019-05-03;2019;competencia;revoca;;CPE581/2018/2;Reg.SIGJ 353-19.B;firma;
-2019-B-0331;331-19;B;2019-05-15;2019;competencia;dispone (contienda);N.N. s/ infracción ley 22.415;FSM8068/2019;Reg.SIGJ 331-19.B;firma;
-2019-B-0415;415-19;B;2019-06;2019;competencia;otro;;CPE581/2018/2;Reg.SIGJ 415-19.B;firma;
+2019-B-0277;277-19;B;2019-04;2019;competencia;revoca;;CPE1084/2018/6/CA3;Reg.SIGJ 277-19.B;firma;
+2019-B-0215;215-19;B;2019-04-07;2019;competencia;dispone (contienda);;CPE1465/2018/CA2;Reg.SIGJ 215-19.B;firma;
+2019-B-0281;281-19;B;2019-05;2019;competencia;confirma;BLAKSLEY, Enrique Juan y otros s/ infracción art. 303, 310 -incorporado por ley 26.733 e infracción a la ley 24.769;CPE1118/2017/4/CA2;Reg.SIGJ 281-19.B;firma;
+2019-B-0353;353-19;B;2019-05-03;2019;competencia;revoca;;CPE581/2018/2/7/CA5;Reg.SIGJ 353-19.B;firma;
+2019-B-0331;331-19;B;2019-05-15;2019;competencia;dispone (contienda);N.N. s/ infracción ley 22.415;CPE8068/2019/1/CA1;Reg.SIGJ 331-19.B;firma;
+2019-B-0415;415-19;B;2019-06;2019;competencia;otro;;CPE581/2018/2/7/CA5;Reg.SIGJ 415-19.B;firma;
 2019-B-0436;436-19;B;2019-06;2019;competencia;dispone (contienda);SISTEMAS Económico, se INTEGRALES DE COMUNICACIONES S.A. S/INF. LEY 24.769;CPE739/2019;Reg.SIGJ 436-19.B;firma;
 2019-B-0392;392-19;B;2019-06-06;2019;competencia;dispone (contienda);;CPE1733/2018;Reg.SIGJ 392-19.B;firma;
 2019-B-0494;494-19;B;2019-07;2019;competencia;otro;PETROPLAST PETROFISA PLASTICOS S.A. S/ INF. LEY 24.769 ’ y atento a haber sido sorteado por error las actuaciones que daban cumplimiento al proceso de verificac;CFP607/2019;Reg.SIGJ 494-19.B;firma;
 2019-B-0728;728-19;B;2019-09;2019;ley 11.683;confirma;;CPE646/2019/CA1;Reg.SIGJ 728-19.B;firma;
 2019-B-0627;627-19;B;2019-09-03;2019;ley 11.683;revoca;;CPE704/2019;Reg.SIGJ 627-19.B;firma;
 2019-B-0792;792-19;B;2019-10;2019;ley 11.683;confirma;;CPE1174/2018;Reg.SIGJ 792-19.B;firma;
-2019-B-0793;793-19;B;2019-10;2019;otra;otro;;CPE932/2015;Reg.SIGJ 793-19.B;firma;
+2019-B-0793;793-19;B;2019-10;2019;otra;otro;;CPE932/2015/4/1/CA3;Reg.SIGJ 793-19.B;firma;
 2019-B-0813;813-19;B;2019-10;2019;competencia;revoca;;CPE610/2017;Reg.SIGJ 813-19.B;firma;
 2019-B-0859;859-19;B;2019-10;2019;competencia;dispone (contienda);VILLALBA HNOS. S.R.L. s/ infracción ley 24.769;CPE274/2019;Reg.SIGJ 859-19.B;firma;
-2019-B-0852;852-19;B;2019-10-25;2019;competencia;revoca;;CFP11775/2016;Reg.SIGJ 852-19.B;firma;
+2019-B-0852;852-19;B;2019-10-25;2019;competencia;revoca;;CFP11775/2016/1/CA1;Reg.SIGJ 852-19.B;firma;
 2019-B-0975;975-19;B;2019-12;2019;ley 11.683;revoca;;CPE1018/2018;Reg.SIGJ 975-19.B;firma;
-2019-B-1032;1032-19;B;2019-12-02;2019;competencia;dispone (contienda);PASKO, Walter Antonio y otros s/ infracción ley 24.769;CPE1489/2019;Reg.SIGJ 1032-19.B;firma;
+2019-B-1032;1032-19;B;2019-12-02;2019;competencia;dispone (contienda);PASKO, Walter Antonio y otros s/ infracción ley 24.769;CPE1489/2019/1/CA1;Reg.SIGJ 1032-19.B;firma;
 2020-B-0051;51-20;B;2020;2020;ley 11.683;otro;‘ ......i ‘...bLby fi-wa, Causa Np CTus j ............ ..... Orden N9 S**? 3 Á (?......._4e la Excma. Camara Nacional de Apela- / en lo Pena! Económico de la Ca;CPE1368/2019/CA1;Reg.51-20.B;firma;
 2020-B-0082;82-20;B;2020;2020;competencia;confirma;;CPE1826/2016/6/CA6;Reg.82-20.B;firma;
 2020-B-0397;397-20;B;2020;2020;competencia;otro;;CPE1510/2019;Reg.SIGJ 397-20.B;firma;
 2020-A-0085;85-20;A;2020-03-06;2020;competencia;revoca;TELES S.A. y NIEVA, María del Carmen s/ inf. ley 24.144;CPE1503/2019/1/CA1;Reg.85-20.A;firma (verificada a mano);
-2020-B-0090;90-20;B;2020-03;2020;competencia;otro;C. A. Sbtvv . Causa N9. 9^ÍÚ31..¡^3.\}.kA^ ■ 4 .............. Orden N9 g9.S^O ■ to Penal Económico de la Capital . Buenos ée la Excma. Camara Nacional de Apei;CPE1288/2018;Reg.90-20.B;firma;
+2020-B-0090;90-20;B;2020-03;2020;competencia;otro;C. A. Sbtvv . Causa N9. 9^ÍÚ31..¡^3.\}.kA^ ■ 4 .............. Orden N9 g9.S^O ■ to Penal Económico de la Capital . Buenos ée la Excma. Camara Nacional de Apei;CPE1288/2018/5/CA2;Reg.90-20.B;firma;
 2020-B-0124;124-20;B;2020-03;2020;ley 11.683;confirma;;CPE1628/2018/CA2;Reg.124-20.B;firma;
-2020-B-0089;89-20;B;2020-03-03;2020;competencia;dispone (contienda);;CPE191/2019;Reg.89-20.B;firma;
-2020-B-0103;103-20;B;2020-03-07;2020;recusación;otro;Actuaciones formadas por separado s/ infracción ley 22.415;CPE1814/2017;Reg.103-20.B;firma;
-2020-B-0194;194-20;B;2020-05;2020;otra;confirma;;CPE635/2016;Reg.194-20.B;firma;
+2020-B-0089;89-20;B;2020-03-03;2020;competencia;dispone (contienda);;CPE191/2019/1/CA1;Reg.89-20.B;firma;
+2020-B-0103;103-20;B;2020-03-07;2020;recusación;otro;Actuaciones formadas por separado s/ infracción ley 22.415;CPE1814/2017/116/CA39;Reg.103-20.B;firma;
+2020-B-0194;194-20;B;2020-05;2020;otra;confirma;;CPE635/2016/3/2/1/CA3;Reg.194-20.B;firma;
 2020-B-0326;326-20;B;2020-08;2020;competencia;otro;PREXEY S.R.L. y otros s/ infracción ley 24.769;CPE1068/2018;Reg.SIGJ 326-20.B;"estilo (sin ""Que,"" y fórmula de cierre)";
 2020-B-0356;356-20;B;2020-09;2020;competencia;dispone (contienda);;CPE223/2020;Reg.SIGJ 356-20.B;firma;
-2020-B-0361;361-20;B;2020-09;2020;competencia;dispone (contienda);FEDERAL SERVICE S.R.L. s/ 24.769;CPE1714/2019;Reg.SIGJ 361-20.B;firma;
-2020-B-0409;409-20;B;2020-09;2020;recurso de casación;otro;;CPE635/2016;Reg.SIGJ 409-20.B;firma;
+2020-B-0361;361-20;B;2020-09;2020;competencia;dispone (contienda);FEDERAL SERVICE S.R.L. s/ 24.769;CPE1714/2019/1/CA1;Reg.SIGJ 361-20.B;firma;
+2020-B-0409;409-20;B;2020-09;2020;recurso de casación;otro;;CPE635/2016/3/2/1/CA3;Reg.SIGJ 409-20.B;firma;
 2020-B-0443;443-20;B;2020-10;2020;competencia;confirma;PREXEY S.R.L. y otros s/ infraction ley 24.769;CPE1068/2018;Reg.SIGJ 443-20.B;firma;
-2020-B-0472;472-20;B;2020-10;2020;competencia;dispone (contienda);;CPE439/2020;Reg.SIGJ 472-20.B;"estilo (sin ""Que,"" y fórmula de cierre)";
-2020-B-0483;483-20;B;2020-10;2020;competencia;revoca;MEGY, HÉCTOR CARLOS S/ INFR. ART. 303 DEL C.P;CPE1514/2015;Reg.SIGJ 483-20.B;firma;
+2020-B-0472;472-20;B;2020-10;2020;competencia;dispone (contienda);;CPE439/2020/1/CA1;Reg.SIGJ 472-20.B;"estilo (sin ""Que,"" y fórmula de cierre)";
+2020-B-0483;483-20;B;2020-10;2020;competencia;revoca;MEGY, HÉCTOR CARLOS S/ INFR. ART. 303 DEL C.P;CPE1514/2015/2/CA2;Reg.SIGJ 483-20.B;firma;
 2020-B-0486;486-20;B;2020-10;2020;competencia;revoca;;CPE374/2019;Reg.SIGJ 486-20.B;firma;
-2020-B-0497;497-20;B;2020-11;2020;competencia;confirma;;CPE575/2018;Reg.SIGJ 497-20.B;firma;
+2020-B-0497;497-20;B;2020-11;2020;competencia;confirma;;CPE575/2018/22/CA9;Reg.SIGJ 497-20.B;firma;
 2020-B-0503;503-20;B;2020-11;2020;competencia;otro;;CPE1068/2018;Reg.SIGJ 503-20.B;firma;
-2020-B-0522;522-20;B;2020-11;2020;competencia;confirma;COMPANIA DE TRATAMIENTOS ECOLOGICOS Y OTROS S/INF. LEY24.769;CPE302/2019;Reg.SIGJ 522-20.B;firma;
-2020-B-0561;561-20;B;2020-12;2020;competencia;confirma;;CFP1587/2020;Reg.SIGJ 561-20.B;firma;
-2020-B-0562;562-20;B;2020-12;2020;competencia;otro;;CPE575/2018;Reg.SIGJ 562-20.B;firma;
-2020-B-0606;606-20;B;2020-12;2020;competencia;dispone (contienda);;CPE1918/2019;Reg.SIGJ 606-20.B;firma;
-2020-B-0620;620-20;B;2020-12;2020;competencia;otro;;CPE302/2019;Reg.SIGJ 620-20.B;firma;
+2020-B-0522;522-20;B;2020-11;2020;competencia;confirma;COMPANIA DE TRATAMIENTOS ECOLOGICOS Y OTROS S/INF. LEY24.769;CPE302/2019/1/CA1;Reg.SIGJ 522-20.B;firma;
+2020-B-0561;561-20;B;2020-12;2020;competencia;confirma;;CPE1587/2020/2/CA2;Reg.SIGJ 561-20.B;firma;
+2020-B-0562;562-20;B;2020-12;2020;competencia;otro;;CPE575/2018/22/CA9;Reg.SIGJ 562-20.B;firma;
+2020-B-0606;606-20;B;2020-12;2020;competencia;dispone (contienda);;CPE1918/2019/1/CA1;Reg.SIGJ 606-20.B;firma;
+2020-B-0620;620-20;B;2020-12;2020;competencia;otro;;CPE302/2019/1/CA1;Reg.SIGJ 620-20.B;firma;
 2021-A-0026;26-21;A;2021;2021;competencia;confirma;DE VIDO JULIO Y OTROS S/DEFRAUDACION CONTRA ADMINISTRACION PUBLICA;CPE1861/2016/2/CA5;Reg.26-21.A;firma;
 2021-A-0309;309-21;A;2021;2021;competencia;dispone (contienda);;CPE1776/2019/2/CA2;Reg.309-21.A;firma;
 2021-A-0492;492-21;A;2021;2021;competencia;dispone (contienda);;CPE680/2016/2/CA1;Reg.492-21.A;firma;
@@ -122,32 +122,32 @@
 2021-B-0239;239-21;B;2021;2021;competencia;confirma;N.N. s/ infraccion ley 22.415;CPE27/2021/1/CA1;Reg.SIGJ 239-21.B;firma;
 2021-A-0019;19-21;A;2021-02;2021;competencia;dispone (contienda);NN s/infraccion ley 22.415;FSM36178/2020/1/CA1;Reg.19-21.A;firma;
 2021-B-0070;70-21;B;2021-02;2021;competencia;otro;;;Reg.SIGJ 70-21.B;firma;
-2021-A-0080;80-21;A;2021-03;2021;competencia;otro;;CPE1861/2016/2;Reg.80-21.A;firma;
+2021-A-0080;80-21;A;2021-03;2021;competencia;otro;;CPE1861/2016/2/CA5;Reg.80-21.A;firma;
 2021-B-0137;137-21;B;2021-03;2021;competencia;dispone (contienda);;CPE1067/2019;Reg.SIGJ 137-21.B;firma;
 2021-B-0165;165-21;B;2021-03;2021;competencia;confirma;;CPE374/2019;Reg.SIGJ 165-21.B;firma;
 2021-B-0180;180-21;B;2021-03;2021;competencia;dispone (contienda);NN S/IN^. ART. 304 CP;CPE892/2019/1/CA2;Reg.SIGJ 180-21.B;firma;
-2021-A-0179;179-21;A;2021-04;2021;competencia;dispone (contienda);;;Reg.179-21.A;firma;
+2021-A-0179;179-21;A;2021-04;2021;competencia;dispone (contienda);;CPE396/2019/1/CA1;Reg.179-21.A;firma;
 2021-B-0196;196-21;B;2021-04;2021;ley 11.683;confirma;;CPE129/2020/1/CA1;Reg.SIGJ 196-21.B;firma;
 2021-B-0197;197-21;B;2021-04;2021;ley 11.683;revoca;;;Reg.SIGJ 197-21.B;firma;
-2021-B-0206;206-21;B;2021-04;2021;competencia;revoca;;CPE413/2019;Reg.SIGJ 206-21.B;firma;
+2021-B-0206;206-21;B;2021-04;2021;competencia;revoca;;CPE413/2019/1/CA1;Reg.SIGJ 206-21.B;firma;
 2021-B-0272;272-21;B;2021-05;2021;competencia;dispone (contienda);;FLP114268/2018;Reg.SIGJ 272-21.B;firma;
 2021-A-0287;287-21;A;2021-06;2021;competencia;dispone (contienda);;CPE309/2021/1/CA1;Reg.287-21.A;firma;
 2021-A-0299;299-21;A;2021-06;2021;competencia;otro;;CPE498/2020/1/CA1;Reg.299-21.A;firma;
 2021-A-0301;301-21;A;2021-06;2021;competencia;revoca;BERNARDI, EDUARDO ALFREDO Y OTROS S/ AVERIGUACION DE DELITO;CPE1311/2019/8/CA1;Reg.301-21.A;firma;
 2021-A-0359;359-21;A;2021-07;2021;recusación;otro;;CPE1016/2017/24/CA14;Reg.359-21.A;firma;
-2021-B-0448;448-21;B;2021-07;2021;competencia;otro;;CPE896/2020;Reg.SIGJ 448-21.B;firma;
+2021-B-0448;448-21;B;2021-07;2021;competencia;otro;;CPE896/2020/1/CA1;Reg.SIGJ 448-21.B;firma;
 2021-B-0449;449-21;B;2021-07;2021;competencia;dispone (contienda);;CPE567/2020/2/CA1;Reg.SIGJ 449-21.B;firma;
 2021-B-0452;452-21;B;2021-07;2021;competencia;dispone (contienda);;CPE161/2021/1/CA1;Reg.SIGJ 452-21.B;firma;
 2021-A-0408;408-21;A;2021-08;2021;recusación;otro;;CPE1016/2017/24/CA14;Reg.408-21.A;firma;
 2021-A-0362;362-21;A;2021-08-02;2021;competencia;dispone (contienda);;CPE109/2021/1/CA2;Reg.362-21.A;firma;
 2021-A-0411;411-21;A;2021-09;2021;recusación;otro;;CCC38642/2018/3/1/CA3;Reg.411-21.A;firma;
 2021-A-0414;414-21;A;2021-09;2021;competencia;revoca;;CPE2009/2018/1/CA1;Reg.414-21.A;firma;
-2021-B-0564;564-21;B;2021-09;2021;competencia;dispone (contienda);;CPE722/2021;Reg.SIGJ 564-21.B;firma;
-2021-B-0591;591-21;B;2021-09;2021;competencia;dispone (contienda);;CPE150/2021;Reg.SIGJ 591-21.B;firma;
+2021-B-0564;564-21;B;2021-09;2021;competencia;dispone (contienda);;CPE722/2021/2/CA2;Reg.SIGJ 564-21.B;firma;
+2021-B-0591;591-21;B;2021-09;2021;competencia;dispone (contienda);;CPE150/2021/1/CA1;Reg.SIGJ 591-21.B;firma;
 2021-B-0597;597-21;B;2021-09;2021;competencia;dispone (contienda);;CPE835/2021;Reg.SIGJ 597-21.B;firma (verificada a mano);
-2021-A-0477;477-21;A;2021-10;2021;competencia;confirma;;CPE662/2021/1;Reg.477-21.A;firma;
+2021-A-0477;477-21;A;2021-10;2021;competencia;confirma;;CPE662/2021/1/CA1;Reg.477-21.A;firma;
 2021-B-0629;629-21;B;2021-10;2021;competencia;dispone (contienda);;CPE865/2017/144;Reg.SIGJ 629-21.B;firma;
-2021-B-0670;670-21;B;2021-10;2021;competencia;revoca;;CPE992/2021;Reg.SIGJ 670-21.B;firma;
+2021-B-0670;670-21;B;2021-10;2021;competencia;revoca;;CPE992/2021/1/CA1;Reg.SIGJ 670-21.B;firma;
 2021-B-0713;713-21;B;2021-11;2021;ley 11.683;confirma;;CPE100/2020/CA1;Reg.SIGJ 713-21.B;firma;
 2021-B-0792;792-21;B;2021-12;2021;competencia;dispone (contienda);;CPE1059/2021;Reg.SIGJ 792-21.B;firma;
 2021-B-0833;833-21;B;2021-12;2021;otra;otro;;CPE1525/2016/12/CA3;Reg.SIGJ 833-21.B;firma;
@@ -155,78 +155,78 @@
 2022-A-0086;86-22;A;2022;2022;recusación;otro;;CPE1016/2017/24;Reg.86-22.A;firma;
 2022-A-0178;178-22;A;2022;2022;competencia;dispone (contienda);;CPE80/2022/1/CA1;Reg.178-22.A;firma;
 2022-A-0438;438-22;A;2022;2022;competencia;dispone (contienda);;CPE228/2021/1/CA1;Reg.438-22.A;firma;
-2022-A-0581;581-22;A;2022;2022;ley 11.683;otro;;CPE549/2022;Reg.581-22.A;firma;
+2022-A-0581;581-22;A;2022;2022;ley 11.683;otro;;CPE549/2022/CA1;Reg.581-22.A;firma;
 2022-A-0645;645-22;A;2022;2022;competencia;revoca;;CPE491/2022/1/CA1;Reg.645-22.A;firma;2022__Reg.645-22.A
 2022-A-0074;74-22;A;2022-02;2022;competencia;otro;;CFP9858/2020/1/CA1;Reg.74-22.A;firma;
-2022-B-0008;8-22;B;2022-02;2022;competencia;dispone (contienda);;CFP1056/2017;Reg.08-22.B;firma;
-2022-B-0059;59-22;B;2022-02;2022;competencia;revoca;;CPE1865/2016;Reg.59-22.B;firma;
-2022-B-0060;60-22;B;2022-02;2022;competencia;revoca;;CPE224/2020;Reg.60-22.B;firma;
+2022-B-0008;8-22;B;2022-02;2022;competencia;dispone (contienda);;CFP1056/2017/2/CA2;Reg.08-22.B;firma;
+2022-B-0059;59-22;B;2022-02;2022;competencia;revoca;;CPE1865/2016/3/CA1;Reg.59-22.B;firma;
+2022-B-0060;60-22;B;2022-02;2022;competencia;revoca;;CPE224/2020/1/CA1;Reg.60-22.B;firma;
 2022-B-0126;126-22;B;2022-04;2022;competencia;dispone (contienda);;CPE515/2021/2/CA2;Reg.126-22.B;firma;
 2022-A-0223;223-22;A;2022-05;2022;competencia;confirma;;CPE2009/2018/3/CA2;Reg.223-22.A;firma;
 2022-B-0175;175-22;B;2022-05;2022;competencia;confirma;;CPE124/2022/CA1;Reg.175-22.B;firma;
-2022-B-0214;214-22;B;2022-05;2022;competencia;confirma;;CCC58881/2016;Reg.214-22.B;firma;
+2022-B-0214;214-22;B;2022-05;2022;competencia;confirma;;CCC58881/2016/2/CA2;Reg.214-22.B;firma;
 2022-B-0215;215-22;B;2022-05;2022;competencia;dispone (contienda);N.N. s/ infracción ley 22.415;CPE796/2021/1/CA1;Reg.215-22.B;firma;
 2022-A-0250;250-22;A;2022-06;2022;competencia;dispone (contienda);VOUGA SA. S/ infracción ley 22.415;CFP109/2022/CA2;Reg.250-22.A;firma;
-2022-A-0252;252-22;A;2022-06;2022;competencia;otro;;CPE2009/2018;Reg.252-22.A;firma;
+2022-A-0252;252-22;A;2022-06;2022;competencia;otro;;CPE2009/2018/3/CA2;Reg.252-22.A;firma;
 2022-A-0261;261-22;A;2022-06;2022;ley 11.683;revoca;;CPE929/2021;Reg.261-22.A;firma;
-2022-B-0245;245-22;B;2022-06;2022;competencia;dispone (contienda);;CPE262/2021;Reg.245-22.B;firma;
-2022-B-0250;250-22;B;2022-06;2022;competencia;dispone (contienda);;CCC19800/2018;Reg.250-22.B;firma;
+2022-B-0245;245-22;B;2022-06;2022;competencia;dispone (contienda);;CPE262/2021/2/CA1;Reg.245-22.B;firma;
+2022-B-0250;250-22;B;2022-06;2022;competencia;dispone (contienda);;CCC19800/2018/1/CA1;Reg.250-22.B;firma;
 2022-B-0284;284-22;B;2022-07;2022;competencia;dispone (contienda);;CPE1455/2021/1/CA1;Reg.284-22.B;firma;
-2022-A-0335;335-22;A;2022-08;2022;ley 11.683;dispone (contienda);;CPE1064/2021;Reg.335-22.A;firma;
-2022-B-0326;326-22;B;2022-08;2022;competencia;revoca;;CPE1814/2017;Reg.326-22.B;firma;
+2022-A-0335;335-22;A;2022-08;2022;ley 11.683;dispone (contienda);;CPE1064/2021/CA1;Reg.335-22.A;firma;
+2022-B-0326;326-22;B;2022-08;2022;competencia;revoca;;CPE1814/2017/128/CA41;Reg.326-22.B;firma;
 2022-B-0328;328-22;B;2022-08;2022;otra;otro;;CPE394/2022;Reg.328-22.B;firma;
-2022-B-0372;372-22;B;2022-08;2022;competencia;dispone (contienda);;CFP4689/2021;Reg.372-22.B;firma;
-2022-B-0373;373-22;B;2022-08;2022;competencia;revoca;;CPE895/2015;Reg.373-22.B;firma;
-2022-B-0374;374-22;B;2022-08;2022;competencia;dispone (contienda);;CPE865/2017;Reg.374-22.B;firma;
+2022-B-0372;372-22;B;2022-08;2022;competencia;dispone (contienda);;CFP4689/2021/1/CA1;Reg.372-22.B;firma;
+2022-B-0373;373-22;B;2022-08;2022;competencia;revoca;;CPE895/2015/6/CA4;Reg.373-22.B;firma;
+2022-B-0374;374-22;B;2022-08;2022;competencia;dispone (contienda);;CPE865/2017/92/1/CA2;Reg.374-22.B;firma;
 2022-A-0401;401-22;A;2022-09;2022;competencia;otro;;CPE1575/2018/3;Reg.401-22.A;firma;
 2022-A-0403;403-22;A;2022-09;2022;competencia;dispone (contienda);QUIÑONES, Ramiro Martin y otros s/ infracción ley 24.144;CCC52907/2014/2/CA2;Reg.403-22.A;firma;
-2022-B-0390;390-22;B;2022-09;2022;competencia;confirma;;CPE712/2021;Reg.390-22.B;firma;
-2022-B-0391;391-22;B;2022-09;2022;recusación;otro;;CCC16067/2018;Reg.391-22.B;firma;
-2022-B-0407;407-22;B;2022-09;2022;competencia;dispone (contienda);;CPE373/2022;Reg.407-22.B;firma;
-2022-B-0408;408-22;B;2022-09;2022;competencia;dispone (contienda);;CPE376/2022;Reg.408-22.B;firma;
+2022-B-0390;390-22;B;2022-09;2022;competencia;confirma;;CPE712/2021/3/CA2;Reg.390-22.B;firma;
+2022-B-0391;391-22;B;2022-09;2022;recusación;otro;;CCC16067/2018/5/CA3;Reg.391-22.B;firma;
+2022-B-0407;407-22;B;2022-09;2022;competencia;dispone (contienda);;CPE373/2022/1/CA1;Reg.407-22.B;firma;
+2022-B-0408;408-22;B;2022-09;2022;competencia;dispone (contienda);;CPE376/2022/1/CA1;Reg.408-22.B;firma;
 2022-A-0512;512-22;A;2022-10;2022;ley 11.683;confirma;;CPE549/2022/CA1;Reg.512-22.A;firma;
-2022-B-0436;436-22;B;2022-10;2022;competencia;confirma;;CPE1814/2017;Reg.436-22.B;firma;
+2022-B-0436;436-22;B;2022-10;2022;competencia;confirma;;CPE1814/2017/128/CA44;Reg.436-22.B;firma;
 2022-A-0510;510-22;A;2022-10-14;2022;competencia;confirma;JET BOX S.R.L. Y OTROS S/ INF. LEY 22.415;CPE1575/2018/4/CA1;Reg.510-22.A;firma;
-2022-B-0494;494-22;B;2022-11;2022;competencia;dispone (contienda);;CFP4689/2021;Reg.494-22.B;firma;
-2022-B-0497;497-22;B;2022-11;2022;competencia;confirma;;CPE409/2021;Reg.497-22.B;firma;
-2022-B-0501;501-22;B;2022-11;2022;competencia;dispone (contienda);;CPE1232/2018;Reg.501-22.B;firma;
-2022-A-0586;586-22;A;2022-12;2022;competencia;dispone (contienda);;CPE662/2022;Reg.586-22.A;firma;2022__Reg.586-22.A
+2022-B-0494;494-22;B;2022-11;2022;competencia;dispone (contienda);;CFP4689/2021/2/CA2;Reg.494-22.B;firma;
+2022-B-0497;497-22;B;2022-11;2022;competencia;confirma;;CPE409/2021/7/CA3;Reg.497-22.B;firma;
+2022-B-0501;501-22;B;2022-11;2022;competencia;dispone (contienda);;CPE1232/2018/2/CA1;Reg.501-22.B;firma;
+2022-A-0586;586-22;A;2022-12;2022;competencia;dispone (contienda);;CPE662/2022/1/CA1;Reg.586-22.A;firma;2022__Reg.586-22.A
 2022-A-0644;644-22;A;2022-12;2022;competencia;dispone (contienda);;FSM57132/2022/1/CA1;Reg.644-22.A;firma;2022__Reg.644-22.A
 2022-B-0561;561-22;B;2022-12;2022;recusación;otro;;CPE575/2018;Reg.561-22.B;firma;
 2022-B-0577;577-22;B;2022-12;2022;competencia;dispone (contienda);;CPE973/2022/1;Reg.577-22.B;firma;
 2022-B-0578;578-22;B;2022-12;2022;ley 11.683;confirma;;CPE784/2022/CA1;Reg.578-22.B;firma;
 2023-A-0060;60-23;A;2023;2023;competencia;dispone (contienda);;CPE491/2022/2/CA2;Reg.60-23.A;firma;2023__Reg.60-23.A
-2023-A-0179;179-23;A;2023;2023;competencia;dispone (contienda);;FRE10261/2019;Reg.179-23.A;firma;2023__Reg.179-23.A
+2023-A-0179;179-23;A;2023;2023;competencia;dispone (contienda);;FRE10261/2019/1/CA2;Reg.179-23.A;firma;2023__Reg.179-23.A
 2023-A-0216;216-23;A;2023;2023;ley 11.683;confirma;;CPE82/2022/CA1;Reg.216-23.A;firma;2023__Reg.216-23.A
 2023-A-0219;219-23;A;2023;2023;ley 11.683;confirma;;CPE81/2022;Reg.219-23.A;firma;2023__Reg.219-23.A
 2023-A-0365;365-23;A;2023;2023;competencia;dispone (contienda);‘'LECCENTRO S.A. y otros S/24.769;CPE1542/2021;Reg.365-23.A;firma;
 2023-A-0519;519-23;A;2023;2023;ley 11.683;revoca;;CPE232/2023/CA1;Reg.519-23.A;firma;
 2023-A-0520;520-23;A;2023;2023;ley 11.683;revoca;;CPE536/2023;Reg.520-23.A;firma;
 2023-A-0558;558-23;A;2023;2023;recusación;otro;;CPE1016/2017;Reg.558-23.A;firma;
-2023-A-0577;577-23;A;2023;2023;ley 11.683;otro;;CPE514/2022;Reg.577-23.A;firma;2023__Reg.577-23.A
-2023-B-0042;42-23;B;2023;2023;competencia;dispone (contienda);;FSM295/2023;Reg.42-23.B;firma;
+2023-A-0577;577-23;A;2023;2023;ley 11.683;otro;;CPE514/2022/CA1;Reg.577-23.A;firma;2023__Reg.577-23.A
+2023-B-0042;42-23;B;2023;2023;competencia;dispone (contienda);;FSM295/2023/1/CA1;Reg.42-23.B;firma;
 2023-A-0012;12-23;A;2023-02;2023;recusación;otro;;CPE906/2022/1/CA1;Reg.12-23.A;firma;2023__Reg.12-23.A
 2023-A-0023;23-23;A;2023-02;2023;competencia;revoca;ACTUACIONES PRETJMTNÁRES ÉÑ CAUSA|N° 248/15 LABORATORIOS ESME SAIC Y OTROS S/ INF. ART. 303, ART. 304 Y EVASIÓN SIMPLE TRIBUTARIA;CPE887/2019/3/CA3;Reg.23-23.A;firma;2023__Reg.23-23.A
 2023-B-0006;6-23;B;2023-02;2023;competencia;dispone (contienda);;CPE1003/2022;Reg.06-23.B;firma;
 2023-A-0024;24-23;A;2023-02-04;2023;ley 11.683;confirma;;CPE514/2022;Reg.24-23.A;firma;
 2023-A-0049;49-23;A;2023-03;2023;competencia;revoca;;CPE1128/2022/1/CA1;Reg.49-23.A;firma;2023__Reg.49-23.A
-2023-B-0075;75-23;B;2023-03;2023;otra;confirma;;CPE1141/2018;Reg.75-23.B;firma;
+2023-B-0075;75-23;B;2023-03;2023;otra;confirma;;CPE1141/2018/8/CA2;Reg.75-23.B;firma;
 2023-B-0120;120-23;B;2023-04;2023;competencia;dispone (contienda);;CPE1174/2022;Reg.120-23.B;firma;
-2023-B-0121;121-23;B;2023-04;2023;competencia;dispone (contienda);MI CORREO EXPRESS S.A. Y OTROS S/ INFRACCIÓN LEY 22.415;CPE119/2022;Reg.121-23.B;firma;
+2023-B-0121;121-23;B;2023-04;2023;competencia;dispone (contienda);MI CORREO EXPRESS S.A. Y OTROS S/ INFRACCIÓN LEY 22.415;CPE119/2022/1/CA1;Reg.121-23.B;firma;
 2023-B-0140;140-23;B;2023-04;2023;suspensión del proceso a prueba;otro;;CPE515/2020/4/CA3;Reg.140-23.B;firma;
-2023-A-0104;104-23;A;2023-04-04;2023;ley 11.683;otro;;CPE514/2022;Reg.104-23.A;firma;2023__Reg.104-23.A
-2023-A-0168;168-23;A;2023-05;2023;competencia;revoca;TERRASUR INVERSIONES y OTROS S/ inf. Ley 22.415;CPE111/2023;Reg.168-23.A;firma;2023__Reg.168-23.A
+2023-A-0104;104-23;A;2023-04-04;2023;ley 11.683;otro;;CPE514/2022/CA1;Reg.104-23.A;firma;2023__Reg.104-23.A
+2023-A-0168;168-23;A;2023-05;2023;competencia;revoca;TERRASUR INVERSIONES y OTROS S/ inf. Ley 22.415;CPE111/2023/1/CA1;Reg.168-23.A;firma;2023__Reg.168-23.A
 2023-B-0181;181-23;B;2023-05;2023;competencia;dispone (contienda);;CPE1348/2021;Reg.181-23.B;firma (verificada a mano);
-2023-B-0191;191-23;B;2023-05;2023;competencia;dispone (contienda);;CPE1369/2021;Reg.191-23.B;firma;
+2023-B-0191;191-23;B;2023-05;2023;competencia;dispone (contienda);;CPE1369/2021/1/CA1;Reg.191-23.B;firma;
 2023-B-0218;218-23;B;2023-05;2023;inhibición;confirma;;;Reg.218-23.B;firma;
 2023-A-0171;171-23;A;2023-05-04;2023;competencia;dispone (contienda);;CPE1267/2022;Reg.171-23.A;firma;2023__Reg.171-23.A
 2023-A-0206;206-23;A;2023-05-23;2023;ley 11.683;confirma;;CPE929/2021/1/CA2;Reg.206-23.A;firma;2023__Reg.206-23.A
 2023-A-0214;214-23;A;2023-06;2023;competencia;dispone (contienda);;CFP1372/2023;Reg.214-23.A;firma;2023__Reg.214-23.A
 2023-B-0224;224-23;B;2023-06;2023;ley 11.683;confirma;;CPE1395/2021;Reg.224-23.B;firma;
-2023-B-0246;246-23;B;2023-06;2023;competencia;dispone (contienda);ATACHAHUA ESPINOZA, CARLOS Sein Y OTROS S/ INFR. LEY 23.737;CFP762/2023;Reg.246-23.B;firma;
+2023-B-0246;246-23;B;2023-06;2023;competencia;dispone (contienda);ATACHAHUA ESPINOZA, CARLOS Sein Y OTROS S/ INFR. LEY 23.737;CFP762/2023/1/CA1;Reg.246-23.B;firma;
 2023-A-0313;313-23;A;2023-07;2023;ley 11.683;confirma;;CPE61/2023/CA1;Reg.313-23.A;firma;2023__Reg.313-23.A
 2023-B-0281;281-23;B;2023-07;2023;agencias de viajes (ley 18.829);otro;;CPE526/2023/CA1;Reg.281-23.B;firma;
-2023-B-0290;290-23;B;2023-07;2023;competencia;dispone (contienda);;CPE706/2020;Reg.290-23.B;firma;
+2023-B-0290;290-23;B;2023-07;2023;competencia;dispone (contienda);;CPE706/2020/2/CA2;Reg.290-23.B;firma;
 2023-B-0306;306-23;B;2023-07;2023;ley 11.683;revoca;;CPE1181/2022;Reg.306-23.B;firma;
 2023-B-0308;308-23;B;2023-07;2023;ley 11.683;revoca;;CPE1173/2022/CA1;Reg.308-23.B;firma;
 2023-A-0269;269-23;A;2023-07-03;2023;ley 11.683;otro;;CPE929/2021/1/CA2;Reg.269-23.A;firma;
@@ -237,119 +237,119 @@
 2023-B-0406;406-23;B;2023-09;2023;agencias de viajes (ley 18.829);otro;;CPE846/2023/CA1;Reg.406-23.B;firma;
 2023-B-0417;417-23;B;2023-09;2023;competencia;dispone (contienda);;CPE523/2023;Reg.417-23.B;firma;
 2023-B-0418;418-23;B;2023-09;2023;competencia;confirma;;CPE1005/2022;Reg.418-23.B;firma;
-2023-A-0383;383-23;A;2023-09-04;2023;competencia;revoca;;CPE528/2022;Reg.383-23.A;firma;
-2023-B-0437;437-23;B;2023-10;2023;competencia;dispone (contienda);SHIMISA DE COMERCIO EXTERIOR S.A. Y OTROS s/ INFRACCIÓN LEY 22.415;FMZ3770/2023;Reg.437-23.B;firma;
+2023-A-0383;383-23;A;2023-09-04;2023;competencia;revoca;;CPE528/2022/3/CA3;Reg.383-23.A;firma;
+2023-B-0437;437-23;B;2023-10;2023;competencia;dispone (contienda);SHIMISA DE COMERCIO EXTERIOR S.A. Y OTROS s/ INFRACCIÓN LEY 22.415;FMZ3770/2023/1/CA1;Reg.437-23.B;firma;
 2023-B-0454;454-23;B;2023-10;2023;competencia;dispone (contienda);;CPE382/2023;Reg.454-23.B;firma;
 2023-B-0458;458-23;B;2023-10;2023;competencia;dispone (contienda);NN. S/ INFRACCIÓN LEY 22.415;CPE67/2023;Reg.458-23.B;firma;
 2023-A-0490;490-23;A;2023-10-25;2023;ley 11.683;confirma;;CPE514/2022/CA1;Reg.490-23.A;firma;
 2023-A-0527;527-23;A;2023-11-17;2023;competencia;dispone (contienda);ELHYMEC S.A.C.I.F. y otro s/ infracción ley 24.769;CPE167/2023/1/CA1;Reg.527-23.A;firma;
 2023-B-0480;480-23;B;2023-11;2023;excusación;otro;;CPE305/2023;Reg.480-23.B;firma;
-2023-B-0492;492-23;B;2023-11;2023;otra;otro;;CPE1031/2022;Reg.492-23.B;firma;
+2023-B-0492;492-23;B;2023-11;2023;otra;otro;;CPE1031/2022/CA1;Reg.492-23.B;firma;
 2023-A-0530;530-23;A;2023-11-24;2023;competencia;dispone (contienda);N.N. s/ infracción ley 22.415;CPE698/2023/1/CA1;Reg.530-23.A;firma;
 2023-B-0549;549-23;B;2023-12;2023;competencia;dispone (contienda);;CFP3007/2023;Reg.549-23.B;firma;
 2023-B-0552;552-23;B;2023-12;2023;competencia;dispone (contienda);;CPE668/2022/2;Reg.552-23.B;firma;
 2023-B-0556;556-23;B;2023-12;2023;ley 11.683;revoca;;CPE293/2023/CA1;Reg.556-23.B;firma;
 2024-A-0049;49-24;A;2024;2024;competencia;dispone (contienda);;CPE1620/2016/32;Reg.49-24.A;firma;
 2024-A-0168;168-24;A;2024;2024;recusación;otro;;CPE1473/2019;Reg.168-24.A;firma;
-2024-A-0184;184-24;A;2024;2024;recusación;otro;;CPE1473/2019;Reg.184-24.A;firma;
+2024-A-0184;184-24;A;2024;2024;recusación;otro;;CPE1473/2019/9/CA2;Reg.184-24.A;firma;
 2024-A-0294;294-24;A;2024;2024;competencia;dispone (contienda);;CPE5/2024;Reg.294-24.A;firma;
-2024-A-0055;55-24;A;2024-02;2024;competencia;dispone (contienda);;CPE1620/2016/14;Reg.55-24.A;firma;
+2024-A-0055;55-24;A;2024-02;2024;competencia;dispone (contienda);;CPE1620/2016/14/2/CA1;Reg.55-24.A;firma;
 2024-B-0003;3-24;B;2024-02;2024;competencia;dispone (contienda);;CPE461/2019;Reg.03-24.B;firma;
 2024-B-0032;32-24;B;2024-02;2024;competencia;otro;;CPE1578/2019;Reg.32-24.B;firma;
 2024-B-0048;48-24;B;2024-02;2024;ley 11.683;otro;;CPE293/2023/CA1;Reg.48-24.B;firma;
 2024-A-0005;5-24;A;2024-02-04;2024;competencia;dispone (contienda);;FLP7209/2023;Reg.05-24.A;firma;
 2024-A-0084;84-24;A;2024-03;2024;competencia;dispone (contienda);;CPE9/2024;Reg.84-24.A;firma;
 2024-B-0061;61-24;B;2024-03;2024;competencia;dispone (contienda);;CPE990/2023;Reg.61-24.B;firma;
-2024-A-0128;128-24;A;2024-04;2024;competencia;dispone (contienda);;CPE1025/2023;Reg.128-24.A;firma;
+2024-A-0128;128-24;A;2024-04;2024;competencia;dispone (contienda);;CPE1025/2023/1/CA2;Reg.128-24.A;firma;
 2024-B-0110;110-24;B;2024-04;2024;competencia;dispone (contienda);;CFP3538/2023/1/CA1;Reg.110-24.B;firma;
 2024-B-0113;113-24;B;2024-04;2024;competencia;dispone (contienda);;CPE980/2023/3/CA1;Reg.113-24.B;firma;
-2024-B-0118;118-24;B;2024-04;2024;competencia;revoca;;CPE1578/2019;Reg.118-24.B;firma;
-2024-B-0131;131-24;B;2024-04;2024;competencia;otro;;CCC71526/2023;Reg.131-24.B;firma;
-2024-B-0140;140-24;B;2024-04;2024;competencia;revoca;;CPE835/2018;Reg.140-24.B;firma;
+2024-B-0118;118-24;B;2024-04;2024;competencia;revoca;;CPE1578/2019/6/CA3;Reg.118-24.B;firma;
+2024-B-0131;131-24;B;2024-04;2024;competencia;otro;;CCC71526/2023/1/CA1;Reg.131-24.B;firma;
+2024-B-0140;140-24;B;2024-04;2024;competencia;revoca;;CPE835/2018/17/CA9;Reg.140-24.B;firma;
 2024-A-0191;191-24;A;2024-05;2024;ley 11.683;confirma;;CPE1162/2023/CA1;Reg.191-24.A;firma;
 2024-B-0169;169-24;B;2024-05;2024;competencia;dispone (contienda);’'MARINO, José Luis y otros s/ infracción ley\ 24.769;FBB10641/2023;Reg.169-24.B;firma;
 2024-B-0188;188-24;B;2024-05-13;2024;competencia;dispone (contienda);;CPE72/2023;Reg.188-24.B;firma;
-2024-B-0198;198-24;B;2024-05-20;2024;competencia;otro;;CPE835/2018;Reg.198-24.B;firma (verificada a mano);
-2024-B-0201;201-24;B;2024-05-21;2024;competencia;dispone (contienda);;CPE1267/2023;Reg.201-24.B;firma;
-2024-B-0203;203-24;B;2024-05-22;2024;competencia;confirma;;CFP3926/2023;Reg.203-24.B;firma;
+2024-B-0198;198-24;B;2024-05-20;2024;competencia;otro;;CPE835/2018/17/CA9;Reg.198-24.B;firma (verificada a mano);
+2024-B-0201;201-24;B;2024-05-21;2024;competencia;dispone (contienda);;CPE1267/2023/1/CA1;Reg.201-24.B;firma;
+2024-B-0203;203-24;B;2024-05-22;2024;competencia;confirma;;CFP3926/2023/1/CA1;Reg.203-24.B;firma;
 2024-A-0276;276-24;A;2024-06;2024;ley 11.683;confirma;;CPE232/2023/CA2;Reg.276-24.A;firma;
-2024-B-0229;229-24;B;2024-06-04;2024;competencia;otro;;CCC49914/2020;Reg.229-24.B;firma;
+2024-B-0229;229-24;B;2024-06-04;2024;competencia;otro;;CCC49914/2020/2/CA1;Reg.229-24.B;firma;
 2024-B-0234;234-24;B;2024-06-05;2024;ley 11.683;confirma;;;Reg.234-24.B;firma;
 2024-A-0293;293-24;A;2024-07-02;2024;ley 11.683;confirma;;CPE428/2023/CA1;Reg.293-24.A;firma;
 2024-B-0268;268-24;B;2024-07-02;2024;otra;confirma;;CPE884/2023;Reg.268-24.B;firma;
 2024-A-0336;336-24;A;2024-08-05;2024;ley 11.683;confirma;;CPE614/2023/CA1;336-24;firma;
-2024-B-0319;319-24;B;2024-08-07;2024;competencia;dispone (contienda);;CPE229/2023;319-24;firma;
+2024-B-0319;319-24;B;2024-08-07;2024;competencia;dispone (contienda);;CPE229/2023/1/CA1;319-24;firma;
 2024-A-0416;416-24;A;2024-09-23;2024;competencia;otro;;CPE43/2024;416-24;firma;
-2024-B-0400;400-24;B;2024-09-23;2024;competencia;dispone (contienda);;CPE308/2024;400-24;firma;2024__Reg.400-24.B
-2024-A-0443;443-24;A;2024-10-01;2024;competencia;revoca;;CPE1392/2021;443-24;firma;
-2024-A-0448;448-24;A;2024-10-08;2024;competencia;dispone (contienda);;CPE4/2024;448-24;firma;
-2024-B-0429;429-24;B;2024-10-08;2024;competencia;dispone (contienda);;CPE3/2024;429-24;firma;2024__Reg.429-24.B
-2024-B-0431;431-24;B;2024-10-09;2024;competencia;dispone (contienda);;CPE150/2021;431-24;firma;
-2024-A-0452;452-24;A;2024-10-10;2024;competencia;dispone (contienda);;CPE498/2023;452-24;firma;
-2024-B-0491;491-24;B;2024-11-07;2024;competencia;otro;;CCC52222/2020;491-24;firma;2024__Reg.491-24.B
-2024-B-0507;507-24;B;2024-11-14;2024;competencia;revoca;;CPE6/2024;507-24;firma;2024__Reg.507-24.B
+2024-B-0400;400-24;B;2024-09-23;2024;competencia;dispone (contienda);;CPE308/2024/1/CA1;400-24;firma;2024__Reg.400-24.B
+2024-A-0443;443-24;A;2024-10-01;2024;competencia;revoca;;CPE1392/2021/1/CA1;443-24;firma;
+2024-A-0448;448-24;A;2024-10-08;2024;competencia;dispone (contienda);;CPE4/2024/1/CA1;448-24;firma;
+2024-B-0429;429-24;B;2024-10-08;2024;competencia;dispone (contienda);;CPE3/2024/1/CA1;429-24;firma;2024__Reg.429-24.B
+2024-B-0431;431-24;B;2024-10-09;2024;competencia;dispone (contienda);;CPE150/2021/1/CA2;431-24;firma;
+2024-A-0452;452-24;A;2024-10-10;2024;competencia;dispone (contienda);;CPE498/2023/1/CA1;452-24;firma;
+2024-B-0491;491-24;B;2024-11-07;2024;competencia;otro;;CCC52222/2020/3/CA4;491-24;firma;2024__Reg.491-24.B
+2024-B-0507;507-24;B;2024-11-14;2024;competencia;revoca;;CPE6/2024/1/CA1;507-24;firma;2024__Reg.507-24.B
 2024-B-0513;513-24;B;2024-11-21;2024;ley 11.683;confirma;;CPE229/2024/CA1;513-24;firma;2024__Reg.513-24.B
-2024-A-0531;531-24;A;2024-11-25;2024;competencia;confirma;;CPE1149/2017;531 24;firma;
-2024-B-0539;539-24;B;2024-12-02;2024;competencia;dispone (contienda);LHS WORLWIDE S.R.L. Y OTROS POR INFRACCIÓN LEY 22.415;CPE382/2023;539-24;firma;2024__Reg.539-24.B
-2024-A-0586;586-24;A;2024-12-26;2024;competencia;revoca;;CPE43/2024;586 24;firma;
-2025-B-0007;7-25;B;2025-02-03;2025;competencia;dispone (contienda);;FSM295/2023;7-25;firma;2025__Reg.07-25.B
-2025-A-0009;9-25;A;2025-02-06;2025;inhibición;dispone (contienda);;CPE779/2024;9-25;firma;
-2025-B-0008;8-25;B;2025-02-07;2025;competencia;dispone (contienda);;CPE65/2023;8-25;firma;
-2025-A-0010;10-25;A;2025-02-10;2025;competencia;revoca;;CPE587/2024;10-25;firma;
-2025-A-0011;11-25;A;2025-02-11;2025;competencia;confirma;;FGR21940/2019;11-25;firma;
-2025-B-0011;11-25;B;2025-02-13;2025;competencia;dispone (contienda);;CPE451/2024;11-25;firma;2025__Reg.11-25.B
-2025-B-0012;12-25;B;2025-02-13;2025;competencia;dispone (contienda);;CCC5425/2021;12-25;firma;2025__Reg.12-25.B
-2025-A-0017;17-25;A;2025-02-14;2025;competencia;dispone (contienda);;CFP2706/2023;17-25;firma;
-2025-A-0026;26-25;A;2025-02-19;2025;competencia;dispone (contienda);;CPE715/2024;26-25;firma;
-2025-A-0034;34-25;A;2025-02-21;2025;competencia;dispone (contienda);;FSM24554/2024;34-25;firma;
+2024-A-0531;531-24;A;2024-11-25;2024;competencia;confirma;;CPE1149/2017/2/CA2;531 24;firma;
+2024-B-0539;539-24;B;2024-12-02;2024;competencia;dispone (contienda);LHS WORLWIDE S.R.L. Y OTROS POR INFRACCIÓN LEY 22.415;CPE382/2023/1/CA2;539-24;firma;2024__Reg.539-24.B
+2024-A-0586;586-24;A;2024-12-26;2024;competencia;revoca;;CPE43/2024/2/CA1;586 24;firma;
+2025-B-0007;7-25;B;2025-02-03;2025;competencia;dispone (contienda);;FSM295/2023/9/CA2;7-25;firma;2025__Reg.07-25.B
+2025-A-0009;9-25;A;2025-02-06;2025;inhibición;dispone (contienda);;CPE779/2024/1/CA1;9-25;firma;
+2025-B-0008;8-25;B;2025-02-07;2025;competencia;dispone (contienda);;CPE65/2023/3/CA1;8-25;firma;
+2025-A-0010;10-25;A;2025-02-10;2025;competencia;revoca;;CPE587/2024/1/CA1;10-25;firma;
+2025-A-0011;11-25;A;2025-02-11;2025;competencia;confirma;;FGR21940/2019/2/CA1;11-25;firma;
+2025-B-0011;11-25;B;2025-02-13;2025;competencia;dispone (contienda);;CPE451/2024/1/CA1;11-25;firma;2025__Reg.11-25.B
+2025-B-0012;12-25;B;2025-02-13;2025;competencia;dispone (contienda);;CCC5425/2021/1/CA1;12-25;firma;2025__Reg.12-25.B
+2025-A-0017;17-25;A;2025-02-14;2025;competencia;dispone (contienda);;CFP2706/2023/3/CA1;17-25;firma;
+2025-A-0026;26-25;A;2025-02-19;2025;competencia;dispone (contienda);;CPE715/2024/1/CA1;26-25;firma;
+2025-A-0034;34-25;A;2025-02-21;2025;competencia;dispone (contienda);;FSM24554/2024/1/CA1;34-25;firma;
 2025-B-0043;43-25;B;2025-03-05;2025;ley 11.683;confirma;;CPE97/2024/CA1;43-25;firma;2025__Reg.43-25.B
-2025-B-0058;58-25;B;2025-03-13;2025;competencia;dispone (contienda);;CPE851/2024;58-25;firma;2025__Reg.58-25.B
-2025-A-0087;87-25;A;2025-03-26;2025;competencia;dispone (contienda);;CPE624/2024;87-25;firma;
-2025-A-0098;98-25;A;2025-03-31;2025;competencia;dispone (contienda);;CPE535/2024;98-25;firma;
-2025-A-0124;124-25;A;2025-04-14;2025;competencia;dispone (contienda);;CPE1283/2023;124-25;firma;
-2025-B-0146;146-25;B;2025-05-14;2025;competencia;dispone (contienda);;CPE810/2024;146-25;firma;2025__Reg.146-25.B
-2025-A-0220;220-25;A;2025-05-30;2025;competencia;otro;;CPE901/2023;220-25;firma;
-2025-B-0175;175-25;B;2025-06-02;2025;competencia;revoca;;CPE843/2024;175-25;firma;2025__Reg.175-25.B
-2025-B-0176;176-25;B;2025-06-02;2025;competencia;dispone (contienda);;CPE575/2024;176-25;firma;2025__Reg.176-25.B
-2025-A-0230;230-25;A;2025-06-10;2025;competencia;dispone (contienda);;CPE1116/2024;230-25;firma;
-2025-B-0207;207-25;B;2025-07-01;2025;competencia;dispone (contienda);FARIÑA, JORGE LEONARDO Y OTROS S/ INFRACCIÓN ARTÍCULO 303 DEL CÓDIGO PENAL;CPE334/2025;207-25;firma;
-2025-A-0274;274-25;A;2025-07-02;2025;competencia;dispone (contienda);;CPE806/2024;274-25;firma;
-2025-A-0296;296-25;A;2025-07-14;2025;competencia;dispone (contienda);;CPE995/2022;296-25;firma;
-2025-B-0229;229-25;B;2025-07-14;2025;competencia;dispone (contienda);;CPE39/2023;229-25;firma;
+2025-B-0058;58-25;B;2025-03-13;2025;competencia;dispone (contienda);;CPE851/2024/1/CA1;58-25;firma;2025__Reg.58-25.B
+2025-A-0087;87-25;A;2025-03-26;2025;competencia;dispone (contienda);;CPE624/2024/1/CA1;87-25;firma;
+2025-A-0098;98-25;A;2025-03-31;2025;competencia;dispone (contienda);;CPE535/2024/1/CA1;98-25;firma;
+2025-A-0124;124-25;A;2025-04-14;2025;competencia;dispone (contienda);;CPE1283/2023/1/CA1;124-25;firma;
+2025-B-0146;146-25;B;2025-05-14;2025;competencia;dispone (contienda);;CPE810/2024/1/CA1;146-25;firma;2025__Reg.146-25.B
+2025-A-0220;220-25;A;2025-05-30;2025;competencia;otro;;CPE901/2023/1/CA1;220-25;firma;
+2025-B-0175;175-25;B;2025-06-02;2025;competencia;revoca;;CPE843/2024/1/CA1;175-25;firma;2025__Reg.175-25.B
+2025-B-0176;176-25;B;2025-06-02;2025;competencia;dispone (contienda);;CPE575/2024/1/CA1;176-25;firma;2025__Reg.176-25.B
+2025-A-0230;230-25;A;2025-06-10;2025;competencia;dispone (contienda);;CPE1116/2024/2/CA1;230-25;firma;
+2025-B-0207;207-25;B;2025-07-01;2025;competencia;dispone (contienda);FARIÑA, JORGE LEONARDO Y OTROS S/ INFRACCIÓN ARTÍCULO 303 DEL CÓDIGO PENAL;CPE334/2025/1/CA1;207-25;firma;
+2025-A-0274;274-25;A;2025-07-02;2025;competencia;dispone (contienda);;CPE806/2024/1/CA1;274-25;firma;
+2025-A-0296;296-25;A;2025-07-14;2025;competencia;dispone (contienda);;CPE995/2022/2/CA1;296-25;firma;
+2025-B-0229;229-25;B;2025-07-14;2025;competencia;dispone (contienda);;CPE39/2023/2/CA1;229-25;firma;
 2025-B-0231;231-25;B;2025-07-14;2025;competencia;dispone (contienda);;CPE805/2024/1/CA1;231-25;firma;
-2025-A-0336;336-25;A;2025-08-04;2025;competencia;dispone (contienda);;CPE206/2025;336-25;firma;
-2025-B-0250;250-25;B;2025-08-04;2025;competencia;revoca;;CPE378/2024;250-25;firma;
-2025-B-0252;252-25;B;2025-08-05;2025;competencia;dispone (contienda);FARIÑA, JORGE LEONARDO Y OTROS S/ INFRACCIÓN ARTÍCULO 303 DEL CÓDIGO PENAL;CPE332/2025;252-25;firma;
-2025-B-0289;289-25;B;2025-09-01;2025;competencia;otro;;CPE382/2023;289-25;firma;
-2025-B-0318;318-25;B;2025-09-15;2025;competencia;dispone (contienda);;CPE56/2025;318-25;firma;
-2025-B-0337;337-25;B;2025-09-23;2025;competencia;dispone (contienda);;CPE209/2025;337-25;firma;
-2025-A-0451;451-25;A;2025-09-29;2025;competencia;dispone (contienda);;CPE25/2022;451-25;firma;
-2025-B-0350;350-25;B;2025-09-29;2025;competencia;dispone (contienda);;CPE1217/2023;350-25;firma;
-2025-A-0453;453-25;A;2025-09-30;2025;competencia;dispone (contienda);;CPE561/2022;453-25;firma;
+2025-A-0336;336-25;A;2025-08-04;2025;competencia;dispone (contienda);;CPE206/2025/1/CA1;336-25;firma;
+2025-B-0250;250-25;B;2025-08-04;2025;competencia;revoca;;CPE378/2024/2/CA1;250-25;firma;
+2025-B-0252;252-25;B;2025-08-05;2025;competencia;dispone (contienda);FARIÑA, JORGE LEONARDO Y OTROS S/ INFRACCIÓN ARTÍCULO 303 DEL CÓDIGO PENAL;CPE332/2025/1/CA1;252-25;firma;
+2025-B-0289;289-25;B;2025-09-01;2025;competencia;otro;;CPE382/2023/2/CA3;289-25;firma;
+2025-B-0318;318-25;B;2025-09-15;2025;competencia;dispone (contienda);;CPE56/2025/1/CA1;318-25;firma;
+2025-B-0337;337-25;B;2025-09-23;2025;competencia;dispone (contienda);;CPE209/2025/2/CA1;337-25;firma;
+2025-A-0451;451-25;A;2025-09-29;2025;competencia;dispone (contienda);;CPE25/2022/1/CA1;451-25;firma;
+2025-B-0350;350-25;B;2025-09-29;2025;competencia;dispone (contienda);;CPE1217/2023/2/CA1;350-25;firma;
+2025-A-0453;453-25;A;2025-09-30;2025;competencia;dispone (contienda);;CPE561/2022/28/CA14;453-25;firma;
 2025-A-0454;454-25;A;2025-09-30;2025;ley 11.683;otro;;CPE203/2024/CA1;454-25;firma;
-2025-A-0460;460-25;A;2025-10-02;2025;competencia;dispone (contienda);;CPE420/2025;460-25;firma;
-2025-B-0428;428-25;B;2025-10-22;2025;competencia;otro;;CCC6320/2025;428-25;firma;
-2025-B-0484;484-25;B;2025-11-04;2025;competencia;confirma;;CCC21359/2017;484-25;firma;
-2025-B-0485;485-25;B;2025-11-04;2025;competencia;confirma;;CPE567/2017;485-25;firma;
-2025-B-0513;513-25;B;2025-11-10;2025;competencia;dispone (contienda);;CPE173/2025;513-25;firma;
-2025-A-0549;549-25;A;2025-11-25;2025;competencia;dispone (contienda);;CPE633/2025;549-25;firma;
-2025-B-0559;559-25;B;2025-12-02;2025;recusación;otro;;CCC75552/2014;559-25;firma;
-2025-A-0582;582-25;A;2025-12-22;2025;competencia;dispone (contienda);;CPE924/2023;582-25;firma;
-2025-A-0583;583-25;A;2025-12-22;2025;competencia;otro;;CPE576/2025;583-25;firma;
-2025-B-0594;594-25;B;2025-12-22;2025;competencia;dispone (contienda);;CPE915/2025;594-25;firma;
-2025-B-0601;601-25;B;2025-12-26;2025;competencia;dispone (contienda);;CPE779/2025;601-25;firma;
-2026-B-0058;58-26;B;2026;2026;competencia;dispone (contienda);;CPE763/2025;58-26;firma;
-2026-B-0005;5-26;B;2026-01-15;2026;competencia;confirma;;CPE1108/2023;5-26;firma;
-2026-A-0051;51-26;A;2026-03-02;2026;competencia;revoca;;CPE2/2022;51-26;firma;
-2026-B-0045;45-26;B;2026-03-03;2026;competencia;otro;;CFP200/2023;45-26;firma;
-2026-A-0125;125-26;A;2026-03-27;2026;competencia;dispone (contienda);;CPE919/2025;125-26;firma;
-2026-B-0171;171-26;B;2026-05-12;2026;competencia;otro;;CFP1790/2023;171-26;firma;
-2026-A-0235;235-26;A;2026-05-13;2026;competencia;confirma;;CPE1207/2025;235-26;firma;
-2026-A-0252;252-26;A;2026-05-26;2026;competencia;dispone (contienda);;CPE295/2024;252-26;firma;
-2026-B-0212;212-26;B;2026-06-05;2026;competencia;confirma;;CPE728/2025;212-26;firma;
-2026-B-0274;274-26;B;2026-08-03;2026;competencia;dispone (contienda);;CPE140/2026;274-26;firma;
-2026-A-0360;360-26;A;2026-08-04;2026;competencia;confirma;;CPE265/2016;360-26;firma;
-2026-B-0321;321-26;B;2026-09-09;2026;competencia;revoca;;CCC42063/2025;321-26;firma;
-2026-A-0476;476-26;A;2026-10-02;2026;competencia;dispone (contienda);;CPE486/2024;476-26;firma;
+2025-A-0460;460-25;A;2025-10-02;2025;competencia;dispone (contienda);;CPE420/2025/1/CA1;460-25;firma;
+2025-B-0428;428-25;B;2025-10-22;2025;competencia;otro;;CCC6320/2025/1/CA1;428-25;firma;
+2025-B-0484;484-25;B;2025-11-04;2025;competencia;confirma;;CCC21359/2017/7/CA6;484-25;firma;
+2025-B-0485;485-25;B;2025-11-04;2025;competencia;confirma;;CPE567/2017/13/CA7;485-25;firma;
+2025-B-0513;513-25;B;2025-11-10;2025;competencia;dispone (contienda);;CPE173/2025/2/CA2;513-25;firma;
+2025-A-0549;549-25;A;2025-11-25;2025;competencia;dispone (contienda);;CPE633/2025/1/CA1;549-25;firma;
+2025-B-0559;559-25;B;2025-12-02;2025;recusación;otro;;CCC75552/2014/8/CA5;559-25;firma;
+2025-A-0582;582-25;A;2025-12-22;2025;competencia;dispone (contienda);;CPE924/2023/1/CA1;582-25;firma;
+2025-A-0583;583-25;A;2025-12-22;2025;competencia;otro;;CPE576/2025/1/CA1;583-25;firma;
+2025-B-0594;594-25;B;2025-12-22;2025;competencia;dispone (contienda);;CPE915/2025/1/CA1;594-25;firma;
+2025-B-0601;601-25;B;2025-12-26;2025;competencia;dispone (contienda);;CPE779/2025/1/CA1;601-25;firma;
+2026-B-0058;58-26;B;2026;2026;competencia;dispone (contienda);;CPE763/2025/1/CA1;58-26;firma;
+2026-B-0005;5-26;B;2026-01-15;2026;competencia;confirma;;CPE1108/2023/124/CA30;5-26;firma;
+2026-A-0051;51-26;A;2026-03-02;2026;competencia;revoca;;CPE2/2022/5/CA2;51-26;firma;
+2026-B-0045;45-26;B;2026-03-03;2026;competencia;otro;;CFP200/2023/2/CA1;45-26;firma;
+2026-A-0125;125-26;A;2026-03-27;2026;competencia;dispone (contienda);;CPE919/2025/1/CA1;125-26;firma;
+2026-B-0171;171-26;B;2026-05-12;2026;competencia;otro;;CFP1790/2023/6/CA4;171-26;firma;
+2026-A-0235;235-26;A;2026-05-13;2026;competencia;confirma;;CPE1207/2025/1/CA1;235-26;firma;
+2026-A-0252;252-26;A;2026-05-26;2026;competencia;dispone (contienda);;CPE295/2024/2/CA1;252-26;firma;
+2026-B-0212;212-26;B;2026-06-05;2026;competencia;confirma;;CPE728/2025/1/CA1;212-26;firma;
+2026-B-0274;274-26;B;2026-08-03;2026;competencia;dispone (contienda);;CPE140/2026/1/CA1;274-26;firma;
+2026-A-0360;360-26;A;2026-08-04;2026;competencia;confirma;;CPE265/2016/13/CA8;360-26;firma;
+2026-B-0321;321-26;B;2026-09-09;2026;competencia;revoca;;CCC42063/2025/1/CA1;321-26;firma;
+2026-A-0476;476-26;A;2026-10-02;2026;competencia;dispone (contienda);;CPE486/2024/48/CA5;476-26;firma;
 2026-A-0477;477-26;A;2026-10-02;2026;competencia;dispone (contienda);;CFP2706/2023/5/CA4;477-26;firma;
-2026-A-0479;479-26;A;2026-10-02;2026;competencia;confirma;;CPE829/2025;479-26;firma;
+2026-A-0479;479-26;A;2026-10-02;2026;competencia;confirma;;CPE829/2025/1/CA1;479-26;firma;
