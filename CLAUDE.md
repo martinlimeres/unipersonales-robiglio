@@ -10,6 +10,7 @@ Quien consulta es Martín, prosecretario de la vocalía de la Dra. Robiglio. Lo 
 - `INDICE.csv`: los mismos datos en tabla (separador `;`), con la columna `autoría_determinada_por` (firma, firma verificada a mano o estilo).
 - `NO_ROBIGLIO.csv`: resoluciones unipersonales de otros jueces (Hornos, Bonzón) que venían en la selección original y se separaron.
 - `buscar.py`: buscador sobre el texto completo. Ver `python3 buscar.py -h`. El filtro `--tipo` filtra por materia (`--tipo competencia`, `--tipo 11.683`, `--tipo recusa`), `--sala A|B`, `--anio`, `--resultado` (confirma, revoca, dispone).
+- `temas.py`: asigna etiquetas temáticas a cada ficha (línea `temas:` y columna `temas` del índice). Materia de la causa (contrabando, estupefacientes, evasión, seguridad social, facturas apócrifas, lavado, cambiario, marcas) y temas: contienda negativa, conexidad y acumulación, regla de la prevención y delito más grave, lugar de comisión, domicilio fiscal, competencia material o federal, justicia ordinaria o local, juzgados penal tributario, declinatoria prematura, economía procesal, desdoblamiento, CPPF; en ley 11.683: clausura, multa, comprobantes y controlador fiscal, acta de constatación, efecto del recurso, graduación de la sanción, reiteración, insignificancia; además inconstitucionalidad, nulidad, derecho de defensa y temor de parcialidad. `python3 buscar.py --temas` lista las etiquetas con su cantidad; `--tema` filtra por ellas. Se detectan por frases típicas: sirven para acotar, pero NO reemplazan la búsqueda en el texto completo. Para ver por qué una ficha tiene una etiqueta: `python3 temas.py --ficha ID`.
 
 Limitaciones conocidas de los datos:
 - Muchos PDF son escaneos y el texto tiene errores de OCR. `buscar.py` tolera tildes, mayúsculas, espacios y las confusiones 1/l/i, 0/o, 5/s; aun así, siempre probar variantes.
@@ -32,7 +33,7 @@ Para ahorrar tiempo y créditos: empezar cada concepto con `--solo-lista`, leer 
 Seguir SIEMPRE estos pasos, aunque la consulta parezca simple.
 
 1. **Descomponer la consulta** en conceptos y armar variantes de cada uno: raíces (`competen`, `incompeten`, `conexid`, `acumula`, `inhib`, `recus`, `excus`), sinónimos y giros habituales ("contienda negativa", "cuestión de competencia", "conexidad subjetiva/objetiva", "lugar de comisión", "domicilio fiscal", "mejor y más pronta administración de justicia", "economía procesal"), y las normas (arts. 18, 19, 20, 21, 22, 23, 24 bis, 37, 41, 42, 55, 58 C.P.P.N.; ley 11.683 y sus artículos; ley 27.430; ley 22.415; ley 27.146; art. 24 inc. 7° del decreto-ley 1285/58; ley 27.063 y 27.482 para el C.P.P.F.).
-2. **Buscar de lo amplio a lo específico**, sin filtros primero: cada concepto por separado (`--solo-lista`), combinados en el mismo considerando (por defecto) y con `--cerca 800`. Después, filtros si la consulta los pide.
+2. **Buscar de lo amplio a lo específico**, sin filtros primero: cada concepto por separado (`--solo-lista`), combinados en el mismo considerando (por defecto) y con `--cerca 800`. Después, filtros si la consulta los pide. Si se usa `--tema`, repetir al menos una búsqueda sin ese filtro para no perder fichas que la etiqueta no detectó.
 3. **Saturación**: seguir probando variantes hasta que dos rondas seguidas no agreguen fichas nuevas.
 4. **Leer antes de citar**: leer el considerando completo (`--considerando ID N` o `--completo`) y confirmar que el pasaje trata el punto.
 5. **Distinguir quién habla**: lo que resolvió el juzgado, lo que planteó la parte o dictaminó la fiscalía, y lo que concluye la jueza.
@@ -58,4 +59,4 @@ Cuando Martín pase nuevos PDF:
 1. Guardarlos en una carpeta temporal fuera del repositorio y correr `python3 agregar.py CARPETA` (simulación). Requiere `pdftotext` (poppler-utils).
 2. El script verifica la fórmula del art. 24 bis, determina la autoría (firma, secretario, estilo), detecta duplicadas y clasifica en BASE, FUERA o REVISAR.
 3. Leer los REVISAR (y controlar por muestreo los demás). Forzar con `--incluir` o `--excluir`.
-4. Aplicar con `--aplicar`, hacer commit y push, e informar a Martín el resultado.
+4. Aplicar con `--aplicar`, correr `python3 temas.py --aplicar` para etiquetar las fichas nuevas, hacer commit y push, e informar a Martín el resultado.

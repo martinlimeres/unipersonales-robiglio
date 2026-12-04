@@ -24,7 +24,7 @@ TÉRMINOS
 
 FILTROS (sobre los datos de cada ficha)
   --sala A|B   --anio 2024 o 2021-2023   --tipo texto   --resultado texto
-  --juez texto   --imputado texto
+  --juez texto   --imputado texto   --tema texto (etiquetas de temas.py)
 
 SALIDA
   --contexto N   caracteres de contexto alrededor de cada coincidencia (def. 350)
@@ -121,7 +121,7 @@ def pasa_filtros(meta, a):
             return False
     return (contiene("tipo", a.tipo) or contiene("otros_temas", a.tipo)) and \
         contiene("resultado", a.resultado) and contiene("jueces", a.juez) and \
-        contiene("imputado", a.imputado)
+        contiene("imputado", a.imputado) and contiene("temas", a.tema)
 
 def buscar(a):
     fichas = sorted(glob.glob(os.path.join(TEXTOS, "*.md")))
@@ -136,6 +136,9 @@ def buscar(a):
         for ocr in (False, True):
             norm = normal(texto, ocr)
             pats = [patron(g, ocr) for g in a.grupos]
+            if a.grupos == [""]:
+                hits.append(0)
+                break
             primeras = [[m.start() for m in p.finditer(norm)] for p in pats]
             if not all(primeras):
                 continue
@@ -195,6 +198,8 @@ def main():
     ap.add_argument("--cerca", type=int)
     ap.add_argument("--sala"); ap.add_argument("--anio"); ap.add_argument("--tipo")
     ap.add_argument("--resultado"); ap.add_argument("--juez"); ap.add_argument("--imputado")
+    ap.add_argument("--tema")
+    ap.add_argument("--temas", action="store_true", help="lista las etiquetas temáticas disponibles y cuántas fichas tiene cada una")
     ap.add_argument("--contexto", type=int, default=350)
     ap.add_argument("--completo", action="store_true")
     ap.add_argument("--solo-lista", action="store_true")
@@ -219,6 +224,19 @@ def main():
             for _, ini, fin in sel:
                 print(texto[ini:fin].strip()); print()
         return
+    if a.temas:
+        import collections
+        c = collections.Counter()
+        for path in glob.glob(os.path.join(TEXTOS, "*.md")):
+            meta, _ = leer_ficha(path)
+            for x in meta.get("temas", "").split(" | "):
+                if x and x != "-":
+                    c[x] += 1
+        for k, v in c.most_common():
+            print(f"{v:5d}  {k}")
+        return
+    if not a.grupos and a.tema:
+        a.grupos = [""]
     if not a.grupos:
         ap.print_help(); return
     mostrar(a, *buscar(a))
